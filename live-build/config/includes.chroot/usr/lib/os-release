@@ -1,0 +1,8 @@
+PRETTY_NAME="LUX OS Aurora 0.1 (Foundation)"
+NAME="LUX OS"
+VERSION_ID="0.1"
+VERSION="0.1 (Aurora)"
+VERSION_CODENAME=aurora
+ID=lux
+ID_LIKE=debian
+HOME_URL="https://example.invalid/luxos"

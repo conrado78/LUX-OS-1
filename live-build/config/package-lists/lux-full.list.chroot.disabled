@@ -1,0 +1,6 @@
+# Edição "full": renomeie removendo ".disabled". Aumenta muito a ISO e o uso de RAM/disco.
+# Bottles NÃO é pacote Debian: instala-se por Flatpak (com.usebottles.bottles) pela LUX Store.
+# steam-installer exige habilitar arquitetura i386 (dpkg --add-architecture i386) e a área non-free/contrib.
+wine
+wine64
+steam-installer
